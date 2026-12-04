@@ -166,3 +166,13 @@
  .outro-copy .social{margin-top:22px}
 }
 
+.price .regular-price{font-size:.73rem;letter-spacing:0;text-transform:none;margin-top:3px}
+.event-action{width:100%;max-width:1320px;margin:16px auto 0;display:flex;align-items:center;gap:10px 15px;flex-wrap:wrap}
+.event-action a{display:inline-flex;align-items:center;min-height:44px;padding:8px 17px;border-radius:999px;background:#aacaFF;color:#0a1b34;font-weight:650}
+.event-action a:hover{background:#d3e4ff}
+.event-action span{color:var(--muted);font-size:.75rem}
+@media(max-width:720px){
+ .details-section{padding-top:clamp(24px,8svh,64px)}
+ .details-heading,.specs,.event-action{margin-inline:0}
+ .event-action{margin-top:9px}
+}
